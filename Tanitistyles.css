@@ -1,0 +1,65 @@
+:root {
+   color: #000000;
+   background-color: #7997d9;
+}
+
+header {
+   width: 100%;
+}
+
+.headerpic {
+   width: 100vw;
+}
+
+.tanitibg {
+    position: relative;
+    width: 800px;
+    margin: auto;
+}
+
+.tanitibg img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.lnk {
+    position: absolute;
+    background: #6C63A8;
+    color: #FFD6A5;
+    padding: 10px 20px;
+}
+
+.lnk1 {
+    top: 150px;
+    left: 10%;
+}
+
+.lnk2 {
+    top: 80px;
+    left: 30%;
+    transform: translateX(-50%);
+}
+
+.lnk3 {
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.lnk4 {
+    top: 80px;
+    right: 30%;
+    transform: translateX(+50%);
+}
+
+.lnk5 {
+    top: 150px;
+    right: 10%;
+}
+
+p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 24px;
+}
